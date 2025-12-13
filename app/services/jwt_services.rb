@@ -6,7 +6,7 @@ class JwtServices
     raise "JWT_SECRET is missing. Add it to .env or docker-compose.yml"
   end
 
-  def self.encode(payload, exp = 12.hours.from_now)
+  def self.encode(payload, exp = 78.hours.from_now)
     payload[:exp] = exp.to_i
     JWT.encode(payload, SECRET, ALGORITHM)
   end
