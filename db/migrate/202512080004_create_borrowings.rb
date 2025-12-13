@@ -1,0 +1,12 @@
+class CreateBorrowings < ActiveRecord::Migration[8.1]
+  def change
+    create_table :borrowings do |t|
+      t.references :user, null: false, foreign_key: true
+      t.references :book, null: false, foreign_key: true
+      t.datetime :borrowed_at, null: false
+      t.datetime :returned_at
+      t.timestamps
+    end
+  end
+end
+# Isso cria a tabela borrowings com referências a usuários e livros, além de campos para datas de empréstimo e devolução.
