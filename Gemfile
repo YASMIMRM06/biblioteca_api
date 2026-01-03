@@ -29,7 +29,7 @@ gem "dotenv-rails"
 
 # ADICIONAR – Para User.has_secure_password
 # ela serve para criptografar senhas e facilitar a autenticação
-gem "bcrypt", "~> 3.1.7"
+gem "bcrypt", "~> 3.1.21"
 
 # Outros gems padrões do Rails
 # servem para facilitar o desenvolvimento e são recomendados
